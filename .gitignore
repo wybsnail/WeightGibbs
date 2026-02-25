@@ -1,0 +1,19 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.slxc
+*.mex*
+*.mat
+*.fig
+
+# Workspace / Secret files
+.DS_Store
+*.log
+*.tmp
+tmpclaude-*
+
+# Local experiment outputs
+*results.csv
+*output/
+assets/*.png
+!assets/representative_result.png
